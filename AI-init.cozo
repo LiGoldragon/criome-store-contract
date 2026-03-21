@@ -1,0 +1,25 @@
+#── Store contract relations ────────────────────────────────────────
+#Shared between criome-stored (the store agent) and any agent that
+#needs to request storage operations or query stored content.
+
+:create store_request {
+  request_id: String =>
+  operation: String,
+  hash: String,
+  source_path: String,
+  media_type: String,
+  origin: String,
+  origin_ref: String,
+  status: String,
+  ts: String
+}
+
+:create store_response {
+  request_id: String =>
+  status: String,
+  hash: String,
+  size: Int,
+  compressed_size: Int,
+  error: String,
+  ts: String
+}

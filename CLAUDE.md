@@ -1,9 +1,5 @@
 # criome-store-contract
 
-Contract-only crate defining the shared datalog schema for criome-stored
-(the store agent). Contains relation definitions and CozoScript — no logic.
+rkyv type definitions for the store protocol, written in aski.
 
-## VCS
-
-Jujutsu (`jj`) is mandatory. Git is the backend only. Always pass `-m` to
-`jj` commands.
+v1 code (CozoDB contract for criome-stored) preserved on the `v1` branch.
